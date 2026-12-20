@@ -1,3 +1,7 @@
+Personal fork i made for research of web ui implementation in case i want to go copy some ideas from here 
+
+----
+
 <img src="docs/banner.jpg" alt="ArmyOfOne" width="100%">
 
 **All-in-one fixes and mod manager for the Final Fantasy XIII trilogy (XIII,
